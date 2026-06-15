@@ -1,0 +1,11 @@
+version: 0.2
+
+phases:
+  build:
+    commands:
+      - echo "Creating Lambda Layer ZIP"
+      - zip -r layer.zip python
+
+artifacts:
+  files:
+    - layer.zip
